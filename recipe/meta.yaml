@@ -3,7 +3,7 @@
 
 package:
   name: r-opera
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d066d7f03ea6bacf39471165cb2656ae168a9747cae770932bc20e4f0e03f025
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
